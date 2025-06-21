@@ -1,0 +1,4 @@
+,automated_rag,baseline_norm_gpt,manual_rag
+automated_rag,1.0,0.0415843508597506,0.0422665049487532
+baseline_norm_gpt,0.0415843508597506,1.0,1.0
+manual_rag,0.0422665049487532,1.0,1.0
